@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>APUSH Chapter 15 Study Guide</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+  :root {
+    --bg: #F4F6F9; --surface: #FFFFFF; --surface-2: #EAEEF5; --ink: #16213A; --muted: #55617A; --line: #D6DCE7;
+    --blue: #23408E; --blue-soft: #DCE4F6; --brass: #8F6612; --brass-soft: #F3E6C6;
+    --good: #1C7048; --good-soft: #D9F0E3; --bad: #A8312B; --bad-soft: #F8DDDA;
+    --serif: "Newsreader", Georgia, "Times New Roman", serif;
+    --sans: "Work Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0E1526; --surface: #16203A; --surface-2: #1E2B4A; --ink: #E7ECF6; --muted: #A2AEC6;
+      --line: #2B3A5E; --blue: #8FA9F0; --blue-soft: #22335F; --brass: #E0B65A; --brass-soft: #3A3018;
+      --good: #6FD3A0; --good-soft: #17382B; --bad: #F08A83; --bad-soft: #452224;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0E1526; --surface: #16203A; --surface-2: #1E2B4A; --ink: #E7ECF6; --muted: #A2AEC6;
+    --line: #2B3A5E; --blue: #8FA9F0; --blue-soft: #22335F; --brass: #E0B65A; --brass-soft: #3A3018;
+    --good: #6FD3A0; --good-soft: #17382B; --bad: #F08A83; --bad-soft: #452224;
+  }
+  html { scroll-padding-top: calc(env(safe-area-inset-top, 0px) + 64px); }
+  *, *::before, *::after { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; -webkit-text-size-adjust: 100%; }
+  header.top { padding: 22px 18px 10px; max-width: 760px; margin: 0 auto; }
+  header.top h1 { font-family: var(--serif); font-weight: 700; font-size: 1.75rem; line-height: 1.12; margin: 0 0 6px; letter-spacing: -0.01em; }
+  header.top p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  nav.tabs { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
+  nav.tabs .row { display: flex; gap: 6px; overflow-x: auto; padding: 10px 14px; max-width: 760px; margin: 0 auto; scrollbar-width: none; }
+  nav.tabs .row::-webkit-scrollbar { display: none; }
+  nav.tabs button { flex: 0 0 auto; font: 500 0.92rem var(--sans); color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 8px 15px; cursor: pointer; min-height: 40px; }
+  nav.tabs button[aria-selected="true"] { background: var(--blue); border-color: var(--blue); color: #fff; }
+  :root[data-theme="dark"] nav.tabs button[aria-selected="true"] { color: #0E1526; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) nav.tabs button[aria-selected="true"] { color: #0E1526; } }
+  button:focus-visible, summary:focus-visible { outline: 3px solid var(--brass); outline-offset: 2px; }
+  main { max-width: 760px; margin: 0 auto; padding: 18px 14px 56px; }
+  h2 { font-family: var(--serif); font-size: 1.4rem; line-height: 1.2; margin: 26px 0 10px; }
+  h2:first-child { margin-top: 4px; }
+  h3 { font-family: var(--serif); font-size: 1.1rem; margin: 0 0 6px; }
+  p { margin: 0 0 12px; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+  .chip { display: inline-block; font: 500 0.78rem var(--sans); color: var(--brass); background: var(--brass-soft); border-radius: 6px; padding: 1px 8px; white-space: nowrap; vertical-align: 1px; }
+  .chip.ch { color: var(--blue); background: var(--blue-soft); }
+  .tag { display: inline-block; font: 500 0.78rem var(--sans); border-radius: 6px; padding: 2px 8px; background: var(--blue-soft); color: var(--blue); }
+  .muted { color: var(--muted); }
+  ul { margin: 0 0 4px; padding-left: 1.15rem; }
+  li { margin-bottom: 6px; }
+  ol { padding-left: 1.3rem; margin: 0; }
+  .lo { border-left: 5px solid var(--blue); }
+  .lo strong { font-family: var(--serif); font-size: 1.05rem; }
+  .tl { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--line); margin-left: 6px; }
+  .tl li { position: relative; padding: 0 0 14px 18px; margin: 0; }
+  .tl li::before { content: ""; position: absolute; left: -7px; top: 7px; width: 12px; height: 12px; border-radius: 50%; background: var(--bg); border: 2px solid var(--blue); }
+  .tl .yr { font-family: var(--serif); font-weight: 700; font-size: 1.05rem; color: var(--blue); }
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; }
+  details > summary { list-style: none; cursor: pointer; padding: 13px 16px; font-family: var(--serif); font-weight: 600; font-size: 1.05rem; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; min-height: 48px; }
+  details > summary::-webkit-details-marker { display: none; }
+  details > summary::after { content: "+"; font-family: var(--sans); font-weight: 500; color: var(--muted); font-size: 1.3rem; line-height: 1; }
+  details[open] > summary::after { content: "\2212"; }
+  details .body { padding: 0 16px 12px; }
+  details .sum-left { flex: 1; }
+  .term details { margin-bottom: 8px; }
+  .term summary { font-family: var(--sans); font-weight: 600; font-size: 1rem; }
+  .score { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 61px); z-index: 4; background: var(--bg); padding: 8px 0; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .score .n { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; }
+  .btn { font: 500 0.9rem var(--sans); border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 10px; padding: 9px 14px; cursor: pointer; min-height: 40px; }
+  .q .stem { font-family: var(--serif); font-size: 1.08rem; line-height: 1.4; margin: 8px 0 12px; }
+  .q .meta { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .opt { display: block; width: 100%; text-align: left; font: 400 0.98rem var(--sans); color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 11px 13px; margin-bottom: 8px; cursor: pointer; line-height: 1.4; }
+  .opt b { display: inline-block; width: 1.6em; color: var(--muted); font-weight: 600; }
+  .opt.correct { background: var(--good-soft); border-color: var(--good); }
+  .opt.wrong { background: var(--bad-soft); border-color: var(--bad); }
+  .opt:disabled { cursor: default; color: var(--ink); opacity: 1; }
+  .why { display: none; margin-top: 10px; padding: 11px 13px; border-radius: 10px; background: var(--surface-2); font-size: 0.94rem; }
+  .why.show { display: block; }
+  .why strong.ok { color: var(--good); }
+  .why strong.no { color: var(--bad); }
+  .essay ol li { margin-bottom: 8px; }
+  .seg { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 0 10px; align-items: center; }
+  .seg .lbl { color: var(--muted); font-size: 0.85rem; margin-right: 2px; }
+  .seg button { font: 500 0.88rem var(--sans); color: var(--muted); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; cursor: pointer; min-height: 38px; }
+  .seg button[aria-pressed="true"] { background: var(--blue-soft); color: var(--blue); border-color: var(--blue); }
+  .opt.sel { border-color: var(--blue); background: var(--blue-soft); }
+  .tb { margin-top: 10px; padding: 10px 13px; border-radius: 10px; border: 1px dashed var(--line); font-family: var(--serif); font-size: 0.9rem; line-height: 1.5; color: var(--muted); word-break: break-word; }
+  .tb b { color: var(--ink); font-weight: 600; }
+  .submit-row { margin: 8px 0 20px; }
+  .btn.primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+  :root[data-theme="dark"] .btn.primary { color: #0E1526; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.primary { color: #0E1526; } }
+  @media (prefers-reduced-motion: no-preference) { .opt { transition: background-color .15s ease, border-color .15s ease; } }
+</style>
+<body>
+
+<header class="top">
+  <h1>APUSH Chapter 15 Study Guide (1865&ndash;1877)</h1>
+  <p>Covers <em>By the People</em> Chapter 15, &ldquo;Reconstruction&rdquo; &mdash; Johnson&rsquo;s plan, Congressional Reconstruction, impeachment, black political life, sharecropping, the Klan, and the end of Reconstruction in 1877.</p>
+</header>
+
+<nav class="tabs" aria-label="Study sections">
+  <div class="row" role="tablist">
+    <button role="tab" id="t-overview" aria-controls="p-overview" aria-selected="true">Overview</button>
+    <button role="tab" id="t-timeline" aria-controls="p-timeline" aria-selected="false">Timeline</button>
+    <button role="tab" id="t-sections" aria-controls="p-sections" aria-selected="false">Sections</button>
+    <button role="tab" id="t-terms" aria-controls="p-terms" aria-selected="false">Terms</button>
+    <button role="tab" id="t-practice" aria-controls="p-practice" aria-selected="false">Practice</button>
+  </div>
+</nav>
+
+<main>
+
+<!-- OVERVIEW -->
+<section id="p-overview" role="tabpanel" aria-labelledby="t-overview">
+  <h2>The one-sentence version</h2>
+  <p>Chapter 15 covers 1865&ndash;1877: Johnson&rsquo;s lenient Presidential Reconstruction and the Black Codes led Congress to pass the Civil Rights Act, the Fourteenth Amendment, and the Reconstruction Act, impeach Johnson, and add the Fifteenth Amendment (15.1); freed people voted, held office, built schools, and found that land was denied and sharecropping took its place (15.2); and the Klan, violence, Northern weariness, Supreme Court decisions, and the Compromise of 1877 ended Reconstruction and ushered in Jim Crow (15.3).</p>
+
+  <h2>The three objectives at a glance</h2>
+  <div class="card lo"><strong>15.1 &mdash; Federal Reconstruction Policy</strong> <span class="chip ch">pp. 447&ndash;458</span>
+    <p class="muted" style="margin:6px 0 0">Radical Republicans, the Freedmen&rsquo;s Bureau, Johnson&rsquo;s plan, the Black Codes, the Fourteenth Amendment, military districts, impeachment, Grant, and the Fifteenth Amendment.</p></div>
+  <div class="card lo"><strong>15.2 &mdash; The Impact of Reconstruction</strong> <span class="chip ch">pp. 458&ndash;465</span>
+    <p class="muted" style="margin:6px 0 0">Revels and Bruce, black officeholders, schools and colleges, Sherman&rsquo;s land order, and sharecropping.</p></div>
+  <div class="card lo"><strong>15.3 &mdash; Terror, Apathy, and the Segregated South</strong> <span class="chip ch">pp. 465&ndash;472</span>
+    <p class="muted" style="margin:6px 0 0">Scalawags and carpetbaggers, the Klan, Colfax, the Enforcement Acts, scandals, Slaughterhouse and Cruikshank, the election of 1876, and Jim Crow.</p></div>
+
+  <h2>How the test questions are asked</h2>
+  <div class="card">
+    <h3>Remember the Facts <span class="tag">easy</span></h3>
+    <p>Direct recall: who did something, what a law or event was, which place or number goes with it.</p>
+  </div>
+  <div class="card">
+    <h3>Understand the Connections <span class="tag">moderate to hard</span></h3>
+    <p>Cause and effect, comparisons, and true/false judgment calls. Watch for "All of the following&hellip; EXCEPT" and "Why&hellip;" questions. Options are kept similar in length on purpose, so you can't guess by which one sounds more detailed.</p>
+  </div>
+  <div class="card">
+    <h3>Strategy for this chapter</h3>
+    <ul>
+      <li>Keep the sequence: Johnson&rsquo;s plan (May 1865), Black Codes (Nov. 1865), Civil Rights Act and vetoes (1866), Fourteenth Amendment (1866&ndash;68), Reconstruction Act (1867), impeachment (1868), Fifteenth Amendment (1870), Klan Act (1871), Colfax (1873), Compromise of 1877.</li>
+      <li>Know the three periods: Presidential Reconstruction, Congressional Reconstruction, and Redemption.</li>
+      <li>Learn the numbers: one-vote acquittal (1868), 53 percent and 73 percent for Grant, 8&ndash;7 Electoral Commission, 22 black members of Congress, 40 acres, 14,000 families in South Carolina, 2,141 killed (Sheridan).</li>
+      <li>Remember what each amendment did: Thirteenth ended slavery, Fourteenth gave citizenship and equal protection, Fifteenth barred race-based denial of the vote.</li>
+      <li>Be able to explain why land redistribution failed and how sharecropping and debt replaced it.</li>
+      <li>Know the Supreme Court cases: Slaughterhouse (1873), Cruikshank (1876), the 1883 Civil Rights decision, and Plessy (1896).</li>
+      <li>For EXCEPT questions, check each option true or false against the text, then pick the one that&rsquo;s false.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="p-timeline" role="tabpanel" aria-labelledby="t-timeline" hidden>
+  <h2>Events in order, Chapter 15</h2>
+  <ul class="tl" id="tl"></ul>
+</section>
+
+<!-- SECTIONS -->
+<section id="p-sections" role="tabpanel" aria-labelledby="t-sections" hidden>
+  <h2>Section by section</h2>
+  <p class="muted">Tap a section to open it. The chip shows the chapter and textbook pages.</p>
+  <div id="sections"></div>
+</section>
+
+<!-- TERMS -->
+<section id="p-terms" role="tabpanel" aria-labelledby="t-terms" hidden>
+  <h2>Key terms, Chapter 15</h2>
+  <p class="muted">Try to define each one before you tap it.</p>
+  <div class="term" id="terms"></div>
+</section>
+
+<!-- PRACTICE -->
+<section id="p-practice" role="tabpanel" aria-labelledby="t-practice" hidden>
+  <h2>Practice questions</h2>
+  <div class="seg" role="group" aria-label="Question set">
+    <span class="lbl">Set</span>
+    <button type="button" id="setHard" aria-pressed="true">Hard (24)</button>
+    <button type="button" id="setWarm" aria-pressed="false">Easy (24)</button>
+  </div>
+  <div class="seg" role="group" aria-label="Mode">
+    <span class="lbl">Mode</span>
+    <button type="button" id="modeExam" aria-pressed="true">Exam (answers at the end)</button>
+    <button type="button" id="modePractice" aria-pressed="false">Practice (instant feedback)</button>
+  </div>
+  <p class="muted" id="setNote"></p>
+  <div class="score">
+    <div><span class="n" id="scoreNum">0 / 0</span> <span class="muted" id="scoreLbl">answered</span></div>
+    <button class="btn" id="resetBtn" type="button">Start over</button>
+  </div>
+  <div id="qs"></div>
+  <div class="submit-row" id="submitRow"><button class="btn primary" id="submitBtn" type="button">Submit exam and show answers</button></div>
+
+  <h2>Analyze It (essays)</h2>
+  <div id="essays"></div>
+</section>
+
+</main>
+<script>
+(function () {
+  "use strict";
+
+  var TIMELINE = [["Dec. 1864","Sherman reaches Savannah with 60,000 troops and 20,000 former slaves; Special Field Order No. 15 sets aside 40-acre parcels for black families","pp. 461–462",15],["Mar. 1865","Lincoln signs the law creating the Freedmen’s Bureau, planned as a one-year agency","p. 448",15],["Apr. 15, 1865","Lincoln dies and Andrew Johnson becomes president, after only 6 weeks as vice president","p. 450",15],["May 29, 1865","Johnson announces Presidential Reconstruction: amnesty for most Confederates, readmission after ratifying the Thirteenth Amendment","p. 450",15],["Summer 1865","Johnson orders land returned to former owners; 40,000 freed people had been settled on “Sherman land”","p. 462",15],["Oct. 1865","General O. O. Howard tells freedmen on Edisto Island, South Carolina, that the land must be returned","p. 462",15],["Nov. 1865","Mississippi passes the first Black Code; other Southern states follow","p. 451",15],["Dec. 1865","The Thirteenth Amendment is ratified; Congress meets, refuses to seat Southern delegates, and creates the Joint Committee on Reconstruction","pp. 452–453",15],["Dec. 1865","White voters in the District of Columbia reject black suffrage, 6,951 to 35","p. 452",15],["Early 1866","Trumbull proposes extending the Freedmen’s Bureau to 1870 and the Civil Rights Bill of 1866; Johnson vetoes both","pp. 452–453",15],["Spring 1866","Congress overrides Johnson’s vetoes of the Freedmen’s Bureau and Civil Rights bills","p. 453",15],["May 1866","Memphis riot: at least 48 killed, nearly all black; black schools, churches, and 90 homes burned","p. 467",15],["1866","The Ku Klux Klan is founded as a social club of Confederate veterans in Tennessee","p. 467",15],["June 1866","Congress passes the Fourteenth Amendment and sends it to the states","p. 453",15],["Jan. 1867","Congress passes, over a veto, a law giving black men in the District of Columbia the vote","p. 454",15],["Mar. 1867","The Reconstruction Act divides the South into five military districts and requires new constitutions with universal male suffrage","p. 454",15],["1867","Congress passes the Tenure of Office Act and a law routing military orders through General Grant; Sojourner Truth criticizes the compromise on suffrage","pp. 454, 457",15],["Feb. 1868","Johnson fires Secretary of War Stanton in violation of the Tenure of Office Act, and the House impeaches him","p. 455",15],["May 1868","The Senate acquits Johnson by one vote","p. 456",15],["July 1868","The Fourteenth Amendment is ratified","p. 454",15],["Sept. 1868","Georgia’s legislature expels all 27 of its African-American members; Grant restores military rule in Georgia two years later","p. 466",15],["Nov. 1868","Grant defeats Horatio Seymour with 53 percent of the popular vote and 73 percent of the electoral vote","p. 456",15],["Feb. 1869","Congress passes the Fifteenth Amendment","p. 456",15],["Jan.–Feb. 1870","Hiram Revels is elected the first African-American U.S. senator; the Fifteenth Amendment is ratified","pp. 456, 458",15],["Mar.–June 1870","First Enforcement Act makes denying the vote a federal crime; Congress creates the Department of Justice","p. 468",15],["Apr. 1871","The Ku Klux Klan Act makes conspiracies to deny voting rights a federal offense","p. 468",15],["Oct. 1871","Grant declares nine South Carolina counties in “lawlessness” and sends troops to arrest hundreds of Klan leaders","p. 469",15],["1872","Grant defeats Horace Greeley; the Klan is largely destroyed by the end of the year","p. 469",15],["Apr. 13, 1873","Colfax, Louisiana, Massacre: whites led by Christopher Columbus Nash kill at least 60 blacks","p. 467",15],["1873","The Slaughterhouse Cases sharply restrict the reach of the Fourteenth Amendment","p. 470",15],["July 4, 1874","Armed whites attack a Republican meeting in Vicksburg, Mississippi","p. 468",15],["Late 1874","White League militants oust Louisiana’s governor; Grant sends 5,000 troops under Sheridan to restore him","p. 470",15],["1875","Congress passes the Civil Rights Act of 1875; Mississippi’s elections end Reconstruction there; Sheridan documents 2,141 black killings in Louisiana","pp. 468–469",15],["Mar. 1876","United States v. Cruikshank rules that protecting individual rights is a state, not a federal, duty","p. 470",15],["Nov. 1876","Tilden wins the popular vote 4,286,808 to 4,034,142, but electoral votes in Florida, Louisiana, and South Carolina are disputed","p. 471",15],["Feb. 26, 1877","Southern Democrats and Ohio Republicans negotiate a compromise: Hayes becomes president and ends Reconstruction","p. 471",15],["Mar. 4, 1877","Rutherford B. Hayes is inaugurated and begins to withdraw federal support from the South","p. 471",15],["1883","The Supreme Court rules the Civil Rights Act of 1875 unconstitutional","p. 470",15],["1896","Plessy v. Ferguson allows “separate but equal” facilities","p. 472",15]];
+  var SECTIONS = [{"t":"Introduction: What Freedom Meant","p":"pp. 447–448","ch":15,"b":["Emancipation changed every part of life. Some former slaves left plantations to find family, others stayed as paid workers. Slaves at Davis Bend took over the Davis plantation themselves in 1862 and ran it.","Freed people could now buy property, refuse to work for former masters, travel without passes, reunite with family, and learn to read. They became teachers, voters, officeholders, and members of Congress.","The chapter’s story is one of high hopes that ended in violence and a tragic ending."]},{"t":"Two Visions of Reconstruction (15.1)","p":"pp. 447–448","ch":15,"b":["Lincoln’s party was split when he died. Most Republicans were still moderates who had come to accept ending slavery but were not committed to voting rights or land for freed people.","The Radical Republicans wanted freedom, the vote, officeholding, and land for former slaves. They said the Confederate states had left the Union and could return only after the federal government reconstructed them.","Lincoln and many others said the states had never left, so there was little to do but hold elections. Lincoln also created the Freedmen’s Bureau in March 1865 and placed faith in Louisiana’s new government, which the radicals thought did not go far enough."]},{"t":"Three Periods of Reconstruction","p":"p. 449","ch":15,"b":["Presidential Reconstruction (1865–1866) was led by Johnson. Congressional Reconstruction (sometimes Radical Reconstruction) began in 1867 and ran through Grant’s two terms. Redemption began with Hayes in 1876 and brought white-only governments back.","The chapter warns that this chronology is too simple. Many factions fought for years, Grant sided with the radicals, and Northerners grew tired of the effort."]},{"t":"Johnson’s Presidential Reconstruction, 1865–1866","p":"pp. 450–451","ch":15,"b":["Johnson was a Tennessee Unionist who had risen from poverty and hated the state’s “slaveocracy.” Radicals welcomed him at first because he said traitors must be punished.","On May 29, 1865, he offered amnesty to most Confederates who swore loyalty, restored their property, and required ratification of the Thirteenth Amendment. Wealthy Confederates with more than $20,000 in property and major officials had to seek pardons, and he granted many.","Southern states formed new governments with many of the same leaders. They passed Black Codes, starting with Mississippi in November 1865, that limited black rights, banned vagrancy, barred guns, and forced labor contracts."]},{"t":"Congress Takes Charge, 1865–1867","p":"pp. 451–454","ch":15,"b":["The Congress that met in December 1865 had a Republican majority led by Charles Sumner in the Senate and Thaddeus Stevens in the House. It was angry that 58 Confederate Congress members, six cabinet officers, and the Confederate vice president had been elected to Congress.","Congress refused to seat Southern delegates and formed the Joint Committee on Reconstruction, led by moderate William Fessenden.","Lyman Trumbull’s moderate bills extended the Freedmen’s Bureau and made all native-born persons (except Indians) citizens with equal rights. Johnson vetoed both and Congress overrode him, ending cooperation.","The Fourteenth Amendment put the Civil Rights Act into the Constitution: citizenship, equal protection, due process, reduced representation for states that deny the vote, a ban on office for rebel officials, and the repudiation of Confederate debt."]},{"t":"The Reconstruction Act and Black Political Life","p":"p. 454","ch":15,"b":["In March 1867, Congress declared the Southern governments inoperative and divided the South into five military districts. New constitutions had to guarantee universal male suffrage, and states had to ratify the Fourteenth Amendment before returning.","Johnson called it the “death-knell of civil liberty.” African-Americans registered, wrote constitutions, struck for higher pay, demanded integrated streetcars, and formed Union Leagues. Former slaves such as James H. Jones, Davis’s old body servant, became political speakers."]},{"t":"Johnson’s Impeachment","p":"pp. 454–456","ch":15,"b":["By 1867 Johnson was irrelevant. Congress passed laws over his veto, routed military orders through Grant, and passed the Tenure of Office Act to keep Stanton in the cabinet.","In February 1868, Johnson fired Stanton, defying the law. The House, led by Stevens and with every Republican voting yes, impeached him. In May 1868 the Senate acquitted him by one vote. Some doubted the law was constitutional, and removing Johnson would have made Ben Wade president."]},{"t":"Grant’s Election and the Fifteenth Amendment","p":"pp. 456–458","ch":15,"b":["Republicans nominated war hero Ulysses S. Grant with Schuyler Colfax and the slogan “Let Us Have Peace.” Democrats chose Horatio Seymour and Francis Blair after 21 ballots. Grant won 53 percent of the popular vote and 73 percent of the electoral vote.","The Fifteenth Amendment (passed February 1869, ratified February 1870) barred denial of the vote by race, color, or previous servitude. It left out the right to hold office and any ban on literacy tests or property qualifications, because Northern states used them too.","Women’s rights leaders such as Susan B. Anthony and Elizabeth Cady Stanton were angry that women were left out. Frederick Douglass urged one step at a time and Sojourner Truth objected. By 1870 black men could vote everywhere."]},{"t":"Voting and Officeholding in the South (15.2)","p":"pp. 458–459","ch":15,"b":["Former Confederate leaders returned to power early on. Henry Wirz of Andersonville was the only Southern official executed, and Johnson granted about 7,000 pardons within a year.","Hiram Revels, born free in North Carolina in 1827 and a minister, became the first African-American senator in January 1870, filling Jefferson Davis’s old seat. Blanche K. Bruce followed in 1874.","Twenty-two blacks served in the House, thirteen of them born slaves, including Joseph Rainey of South Carolina. Reconstruction governments widened voting, built public schools, and funded improvements."]},{"t":"Schools for Freedom","p":"pp. 459–461","ch":15,"b":["Freed people had a huge hunger for literacy, a thing that had been a crime under slavery. Booker T. Washington said it was “a whole race trying to go to school.”","By 1870, several thousand white and black teachers worked in schools for former slaves. The Freedmen’s Bureau and Northern missionary groups helped found black colleges such as Atlanta, Fisk, Hampton, and Tougaloo to train teachers.","By 1869 most of the Bureau’s 3,000 teachers were black. The state constitutions required by the 1867 Reconstruction Act created public school systems that survived the end of Reconstruction. W. E. B. Du Bois said public education was “a Negro idea.”"]},{"t":"Land and the Reality of Sharecropping","p":"pp. 461–465","ch":15,"b":["Freed people wanted land. After Sherman reached Savannah in December 1864, Special Field Order No. 15 gave 40-acre parcels (and army mules) on the coast, and about 40,000 people settled on “Sherman land.”","Johnson ended the policy, pardoned owners, and had General O. O. Howard return the land, as he told freedmen on Edisto Island in October 1865. Only South Carolina created a land commission, which gave land to about 14,000 black families.","Wage labor on old plantations was disliked and vagrancy laws forced people to take work. Sharecropping emerged as a compromise: the owner supplied land, housing, seed, and a loan (the “furnish”), and the family farmed 15 to 40 acres for a share of the crop.","Planters cheated at “the settle,” and the credit system at plantation stores left families in debt. Sharecropping gave some independence at first but tied black families to poverty for generations."]},{"t":"Opposition to Black Rights (15.3)","p":"pp. 465–467","ch":15,"b":["The Southern Republican Party was the party of black rights. Blacks in Union Leagues were at its heart, with scalawags (Southern whites who backed it) and carpetbaggers (Northerners who moved South) as allies.","In September 1868, Georgia’s legislature expelled all 27 black members, and Grant reinstated military rule in 1870. Southern Democrats such as L.Q.C. Lamar of Mississippi worked for “white only” government and secretly stayed close to violent groups."]},{"t":"The Rise of Violence and the Ku Klux Klan","p":"pp. 467–468","ch":15,"b":["The Klan began in Tennessee in 1866 as a Confederate veterans’ club and became a terror group that killed Republican leaders, teachers, and blacks in general. Similar groups included the Knights of the White Camellia and the White Line.","Violence came early: a Memphis riot in May 1866 killed at least 48, and a New Orleans riot killed 34 blacks and three white supporters. At Colfax, Louisiana, on April 13, 1873, whites led by Christopher Columbus Nash killed at least 60 blacks.","In Mississippi in 1874–75, armed whites broke up Republican meetings in Vicksburg and Yazoo City and kept blacks from voting at Port Gibson and Peytona. Reconstruction ended in Mississippi with the 1875 elections."]},{"t":"Efforts to Defend Reconstruction","p":"pp. 468–469","ch":15,"b":["Congress passed the first Enforcement Act in March 1870 and two more later. The Ku Klux Klan Act (April 1871) made conspiracies against voting a federal crime, and the Department of Justice was created in June 1870.","Grant used the laws in October 1871 to send troops into nine South Carolina counties and arrest hundreds of Klan leaders. By the end of 1872 the Klan had been destroyed as an organization.","Violence continued. In 1875, Philip Sheridan documented 2,141 blacks killed and 2,115 wounded in Louisiana since the war, with none punished, and Henry Adams’s committee documented 683 murders around the Red River."]},{"t":"A Changing National Mood and the End of Reconstruction","p":"pp. 469–471","ch":15,"b":["The North grew tired. Reconstruction governments were accused of corruption, the Grant administration had scandals such as the Gold Corner attempt by Jay Gould and James Fisk and the Whiskey Ring, and the Democrats gained in Congress in 1872.","In late 1874, when White League militants ousted Louisiana’s Republican governor, Grant sent 5,000 troops. The sight of soldiers entering the legislature caused a backlash.","The Supreme Court narrowed the Fourteenth Amendment in the Slaughterhouse Cases (1873), ruled in United States v. Cruikshank (1876) that protecting individual rights was a state matter, and struck down the Civil Rights Act of 1875 in 1883."]},{"t":"The Election of 1876 and the Compromise of 1877","p":"pp. 470–472","ch":15,"b":["Republicans nominated Rutherford B. Hayes and Democrats nominated Samuel Tilden. Tilden won the popular vote, but Republican boards in Florida, Louisiana, and South Carolina threw out votes for Hayes’s benefit. Some Democrats said “Tilden or War.”","A 15-member Electoral Commission voted 8 to 7 for Hayes. On February 26, 1877, Southern Democrats and Ohio Republicans agreed that Hayes would be president and end federal protection of Republican governments. He was inaugurated March 4, 1877.","After 1877 white rule was assured in the South: blacks lost the vote, education budgets were cut, and sharecropping favored owners."]},{"t":"The Birth of the Segregated South","p":"pp. 471–472","ch":15,"b":["Disenfranchisement and segregation came gradually. George H. White, the last black congressman of the era, left in 1901, and there were no black members of Congress for 28 years until Oscar De Priest.","Jim Crow segregation, named for a minstrel show character, spread through schools, transportation, and public places. Lynching kept blacks fearful. Plessy v. Ferguson (1896) approved “separate but equal.”","The conclusion asks why Eric Foner called Reconstruction “America’s Unfinished Revolution.”"]}];
+  var TERMS = [["Radical Republicans","Definition: A shifting group of Republican congressmen who favored abolishing slavery and giving full rights to former slaves, led by Charles Sumner and Thaddeus Stevens. Significance: They pushed Congress to take over Reconstruction from Johnson. p. 447",15],["Freedmen’s Bureau","Definition: Agency created by Congress in March 1865 to provide social, educational, and economic services and protection to former slaves. Significance: It distributed food, helped found schools and colleges, and did far more than Lincoln imagined. p. 448",15],["Presidential Reconstruction","Definition: The immediate postwar era (1865–1866) when Johnson took the lead in returning rights to the Confederate states. Significance: It brought back the old leaders and the Black Codes, and led Congress to take over. p. 449",15],["Congressional Reconstruction","Definition: The period when the Republican Congress controlled Reconstruction policy, also called Radical Reconstruction. Significance: It brought military districts, black suffrage, and new state governments. p. 449",15],["Redemption","Definition: The term used by opponents of Reconstruction for the era when federal involvement ended and white Southerners regained control and ended black political rights. Significance: It followed Hayes’s election and led to disenfranchisement in the 1890s. p. 449",15],["Black Codes","Definition: Laws passed by Southern states denying many citizenship rights to free blacks and controlling their labor, movement, and employment. Significance: They convinced Northerners that Johnson’s plan had failed. Mississippi’s was first (November 1865). p. 451",15],["Union Leagues","Definition: Republican Party organizations led by African-Americans in the South. Significance: They were a base for political action and mutual support after 1865. p. 454",15],["Sharecropping","Definition: A labor system in which landowners provided laborers with a house, tools, and credit in exchange for a share of the crop. Significance: It gave freed people some independence but trapped them in debt and poverty. p. 464",15],["Scalawags","Definition: A disparaging term for Southern whites who supported the Republican Party during Reconstruction. Significance: They included wartime Unionists such as James Longstreet. p. 466",15],["Carpetbaggers","Definition: A term used by white Southerners for Northerners who came South to help with Reconstruction. Significance: Many were Union veterans and some were opportunists, such as Mississippi’s Governor Adelbert Ames. p. 466",15],["Ku Klux Klan","Definition: A vigilante group founded by Confederate veterans in Tennessee in 1866 that terrorized black people and Republicans. Significance: It aimed to end Reconstruction and was suppressed by 1872. p. 467",15],["Jim Crow segregation","Definition: Segregation laws that became widespread in the South in the 1890s, named for a minstrel show character. Significance: It lasted into the 1960s. p. 472",15],["Andrew Johnson","Definition: Tennessee senator and Lincoln’s second-term vice president who became president in April 1865. Significance: He gave Confederates easy amnesty, vetoed Congress’s bills, and was impeached but acquitted by one vote. p. 450",15],["Thaddeus Stevens","Definition: Pennsylvania congressman and leader of the Radical Republicans in the House. Significance: He wanted the whole fabric of Southern society changed and led the impeachment. p. 451",15],["Charles Sumner","Definition: Massachusetts senator and Radical Republican leader. Significance: He thought Lincoln had agreed to demand black voting, and opposed any amendment without it. p. 447",15],["Lyman Trumbull","Definition: Illinois senator who proposed the Freedmen’s Bureau extension and the Civil Rights Bill of 1866. Significance: His moderate bills were vetoed and passed over the veto. p. 452",15],["Civil Rights Act of 1866","Definition: Law that defined all persons born in the United States (except Indians) as citizens with equal legal rights to contract and sue. Significance: It ended the Dred Scott distinction and was passed over Johnson’s veto. p. 452",15],["Fourteenth Amendment","Definition: Amendment guaranteeing citizenship to all born or naturalized in the United States, equal protection, and due process. Significance: It also cut representation for states denying the vote and was ratified July 1868. pp. 453–454",15],["Reconstruction Act of 1867","Definition: Law that declared Southern governments inoperative and divided the South into five military districts. Significance: It required new constitutions with universal male suffrage. p. 454",15],["Tenure of Office Act","Definition: Law requiring Senate approval before the president could remove officials whose appointment needed Senate consent. Significance: Johnson’s firing of Stanton broke it and led to impeachment. p. 454",15],["Impeachment of Andrew Johnson","Definition: House impeachment in 1868 for violating the Tenure of Office Act, tried by the Senate. Significance: Johnson was acquitted by one vote but his political career was over. pp. 455–456",15],["Edwin Stanton","Definition: Lincoln’s Secretary of War, who took a tough stance on Reconstruction. Significance: Johnson’s firing of him in February 1868 caused the impeachment. p. 454",15],["Ulysses S. Grant","Definition: Civil War hero elected president in 1868 with the slogan “Let Us Have Peace.” Significance: He supported the radicals and enforced Reconstruction laws, but his administration was tarnished by scandal. p. 456",15],["Fifteenth Amendment","Definition: Amendment saying the right to vote cannot be denied on account of race, color, or previous condition of servitude. Significance: Ratified February 1870, it omitted women and bans on literacy tests. pp. 456–457",15],["Frederick Douglass","Definition: Former slave, abolitionist, and women’s rights supporter. Significance: He broke with Anthony and Stanton over the Fifteenth Amendment, urging one step at a time. p. 457",15],["Sojourner Truth","Definition: Former slave and abolitionist who criticized the compromise on voting. Significance: She said that if black men got rights but not women, the men would be “masters over the women.” pp. 457–458",15],["Hiram Revels","Definition: Minister born free in North Carolina in 1827, elected to the Senate from Mississippi in 1870. Significance: The first African-American senator, he filled Jefferson Davis’s old seat. p. 458",15],["Blanche K. Bruce","Definition: Born a slave, educated at Oberlin, and elected to the Senate from Mississippi in 1874. Significance: He was the last African-American senator until Edward Brooke in 1966. p. 459",15],["Special Field Order No. 15","Definition: General Sherman’s December 1864 order giving 40-acre parcels of confiscated land to black families. Significance: “40 acres and a mule” became a symbol of freedom, but Johnson ended it. p. 462",15],["Freedmen’s schools and black colleges","Definition: Schools and colleges such as Atlanta, Fisk, Hampton, and Tougaloo started by freed people, the Bureau, and missionaries. Significance: They trained teachers, and by 1869 most of the Bureau’s teachers were black. p. 461",15],["Colfax Massacre","Definition: April 13, 1873 attack in which armed whites led by Christopher Columbus Nash killed at least 60 blacks in Colfax, Louisiana. Significance: It showed the violence against Reconstruction; the Cruikshank case came out of it. p. 467",15],["Enforcement Acts","Definition: Laws passed in 1870–71 making denial of the vote a federal crime, including the Ku Klux Klan Act of April 1871. Significance: Grant used them to arrest Klan members, destroying the Klan by 1872. p. 468",15],["Department of Justice","Definition: Agency created in June 1870 with a specific mandate to enforce Reconstruction laws. Significance: It expanded federal power to prosecute crimes against individuals. p. 468",15],["Whiskey Ring","Definition: A group of officials and distillers that defrauded the Treasury of whiskey taxes. Significance: It was a major Grant administration scandal, leading to indictments of over 200 and the resignation of Orville Babcock. p. 470",15],["Slaughterhouse Cases","Definition: A 1873 Supreme Court decision on New Orleans butchers challenging a monopoly. Significance: It sharply restricted the reach of the Fourteenth Amendment. p. 470",15],["United States v. Cruikshank","Definition: A 1876 Supreme Court decision, written by Chief Justice Waite, on a participant in the Colfax attack. Significance: It ruled that protecting individual rights was a state duty, ending an enforcement tool. p. 470",15],["Compromise of 1877","Definition: Agreement of Southern Democrats and Ohio Republicans to let Hayes become president if he ended Reconstruction. Significance: It withdrew federal protection and ended Reconstruction. p. 471",15],["Plessy v. Ferguson","Definition: An 1896 Supreme Court decision holding that “separate but equal” facilities were constitutional. Significance: It capped segregation. p. 472",15]];
+  var TOPIC_TITLE = {"15.1":"Federal Reconstruction Policy","15.2":"The Impact of Reconstruction","15.3":"Terror, Apathy, and the Creation of the Segregated South"};
+  var HARD_RAW = [{"lo":"15.1","q":"Why did most Republicans reject Johnson’s Presidential Reconstruction by late 1865?","o":["Johnson’s plan had required every Southern state to grant the vote to black men immediately","Johnson had refused to require that Southern states ratify the Thirteenth Amendment first","Former Confederate leaders were returning to power and the South was passing Black Codes","Johnson’s amnesty applied only to a few soldiers and left most former Confederates unpardoned"],"a":2,"w":"The Confederate vice president and dozens of Confederate officials were elected to Congress, and Black Codes limited black rights, so the results resembled the prewar South.","p":"pp. 451–452"},{"lo":"15.1","q":"All of the following were differences between Radical Republicans and Lincoln’s moderate views EXCEPT","o":["Both groups wanted Confederate leaders to remain in charge of the new Southern governments","Radicals argued the Confederate states had left the Union and could return only after reconstruction","Radicals wanted formerly enslaved people to receive the vote and the right to hold office","Radicals wanted land provided to those who had worked as slaves on other people’s land"],"a":0,"w":"Radicals wanted the traitors who led the rebellion kept out of power. Lincoln and moderates said the states had never left, but neither group wanted rebel leaders in charge.","p":"pp. 447–448"},{"lo":"15.1","q":"What was the main effect of the Tenure of Office Act of 1867?","o":["It forced Johnson to resign after the Senate voted to convict him in 1868","It gave Johnson control over the military districts created by the Reconstruction Act","It required the Senate to approve any new cabinet member the president wished to appoint","It set up Johnson’s conflict with Congress when he fired Secretary of War Stanton"],"a":3,"w":"Congress wanted Stanton to stay in office, so it required Senate consent to remove him. Johnson fired him anyway in February 1868, and the House impeached him.","p":"pp. 454–455"},{"lo":"15.1","q":"Which of the following best describes the outcome of Andrew Johnson’s impeachment?","o":["The Senate removed him from office and Benjamin Wade became president","The House impeached him, but the Senate acquitted him by one vote","The Supreme Court ruled that the Tenure of Office Act was constitutional","The House refused to bring charges because several Republicans voted no"],"a":1,"w":"Every Republican in the House voted for impeachment, but the Senate fell one vote short in May 1868. Johnson stayed in office for the rest of his term.","p":"pp. 455–456"},{"lo":"15.1","q":"Which statement about the Fourteenth Amendment is accurate?","o":["It gave all black men the right to vote in every state across the Union","It reduced representation for states that kept male citizens from voting","It guaranteed women the right to vote in federal elections in all states","It was ratified by Southern states before they had to write new constitutions"],"a":1,"w":"The amendment defined citizenship and equal protection, but it did not directly guarantee voting. It reduced representation for states that denied the vote to men.","p":"pp. 453–454"},{"lo":"15.1","q":"Why did Trumbull’s bills in 1866 bring about a break between Johnson and Congress?","o":["Trumbull proposed to give the vote to all black men and to white women","Trumbull asked Congress to remove Johnson from office after an impeachment vote","Johnson signed the bills but then refused to enforce them in the South","Johnson vetoed two moderate bills and Congress passed them over his vetoes"],"a":3,"w":"The bills were moderate and expected to pass easily. The vetoes showed Johnson would oppose any measure protecting black rights, and the overrides ended presidential-led Reconstruction.","p":"pp. 452–453"},{"lo":"15.1","q":"What did the Reconstruction Act of 1867 require of the former Confederate states?","o":["Writing constitutions guaranteeing male suffrage and ratifying the Fourteenth Amendment","Returning to the Union immediately if their legislatures approved the Thirteenth Amendment","Giving land of at least forty acres to each family that had formerly been enslaved","Holding new elections under the supervision of former Confederate officers in each state"],"a":0,"w":"The act made the existing governments inoperative, placed the states in five military districts, and tied readmission to new constitutions and the Fourteenth Amendment.","p":"p. 454"},{"lo":"15.1","q":"Why did the Fifteenth Amendment fail to protect black voting for long?","o":["It limited the right to vote to men who owned property or who could read and write","It allowed states to decide whether former slaves could vote in state elections","It did not ban literacy tests or property rules that could exclude voters","It was ratified by too few states to take effect until after Reconstruction ended"],"a":2,"w":"Supporters feared losing Northern states that used literacy tests or property qualifications, so they left out wording that would have banned those tricks. Southern states later used them.","p":"pp. 456–457"},{"lo":"15.1","q":"Why were leaders of the women’s rights movement angry about the Fifteenth Amendment?","o":["It had been written by Douglass without consulting Anthony, Stanton, or Truth in 1869","It gave the vote only to women who had been slaves and not to white women","It restricted the vote to citizens who had fought in the Civil War","It protected the vote for black men but ignored the vote for women of every race"],"a":3,"w":"Anthony, Stanton, and Truth had worked for abolition and now saw women left out. Douglass urged a step-by-step approach, which led to a temporary break.","p":"p. 457"},{"lo":"15.2","q":"Which of the following is accurate about Hiram Revels?","o":["He was born a slave in Mississippi and had attended Oberlin College as a young man","He was chosen by a legislature of 40 blacks and 100 whites to fill Davis’s old seat","He was elected by a legislature dominated by blacks that had expelled its white members","He served as Mississippi’s senator until 1901 after the end of Reconstruction in his state"],"a":1,"w":"Revels was born free in North Carolina in 1827 and was a minister. The mixed legislature that chose him was not black-dominated. Blanche Bruce was the one educated at Oberlin.","p":"pp. 458–459"},{"lo":"15.2","q":"Which of the following is true of African-American officeholders during Reconstruction?","o":["They held a majority of seats in every Southern state legislature after 1867","No black man was elected to the U.S. Senate during the entire Reconstruction era","Twenty-two served in Congress, and thirteen of them had been born as slaves","Most of them had been educated in the North before the Civil War began"],"a":2,"w":"Black officeholders served in significant numbers but were not a majority in most bodies. Two senators, Revels and Bruce, were elected from Mississippi.","p":"p. 459"},{"lo":"15.2","q":"What was the main reason public schools in the South survived after Reconstruction ended?","o":["Reconstruction constitutions had required public school systems","Northern governments continued to fund Southern schools for decades after 1877","The Supreme Court ruled that every state must maintain a public school system","The Freedmen’s Bureau stayed in control of Southern schools until the 1890s"],"a":0,"w":"The 1867 Reconstruction Act required new constitutions that were expected to support public education, and the school systems remained as states returned to white rule.","p":"p. 461"},{"lo":"15.2","q":"What did the freed people’s drive for education show?","o":["Former slaves saw literacy as proof of independence and often began schools themselves","Former slaves expected Northern teachers to run schools without any local help or funding","Former slaves cared less about education than about gaining the right to vote","Former slaves had been taught to read by planters in most Southern states"],"a":0,"w":"Alvord’s report was surprised that black communities started their own schools before any outside teachers arrived. Literacy had been a crime under slavery, which made it a symbol of freedom.","p":"pp. 460–462"},{"lo":"15.2","q":"Why did the “40 acres and a mule” policy fail to bring land to most freed people?","o":["Congress repealed Sherman’s order after Northern farmers demanded the land","Freed people had given up their claims after being offered paid jobs on plantations","Johnson ordered the land returned to its former owners and issued pardons","Sherman’s order had applied only to land in Texas and the Indian Territory"],"a":2,"w":"Sherman’s Special Field Order No. 15 settled about 40,000 on coastal land, but Johnson ended the policy and had General Howard tell freedmen to leave, as at Edisto Island.","p":"p. 462"},{"lo":"15.2","q":"How did sharecropping differ from the plantation wage system that preceded it?","o":["Landowners paid cash wages at the end of each week to workers in gangs","Families farmed their own plots for a share of the crop rather than wages","Sharecroppers owned the land they farmed once they repaid their first year’s loan","Landowners supervised work in large gangs as they had under slavery"],"a":1,"w":"Freed people disliked wage labor on plantations. Sharecropping let families work separate plots for a share of the crop, which landowners at first disliked as it gave independence.","p":"pp. 463–464"},{"lo":"15.2","q":"What was the most damaging long-term result of the sharecropping credit system?","o":["Banks refused to lend to planters who had hired black workers from former plantations","Sharecroppers could leave their landlords only after the harvest was fully paid","Freed people received too much credit and refused to farm during the growing season","Crops were mortgaged before they were planted, so families sank further into debt"],"a":3,"w":"Plantation stores sold goods on credit at high prices and planters sometimes cheated at “the settle.” Many sharecroppers owed more than they earned and remained tied to the land.","p":"pp. 464–465"},{"lo":"15.3","q":"Which of the following best describes the Ku Klux Klan in its early years?","o":["A political party that nominated candidates for state office in the South in 1868","A secret veterans’ group that terrorized Republicans, teachers, and blacks","A union of white farmers that opposed railroad owners and the Republican governments","A federal agency that enforced the Fifteenth Amendment under Grant’s direction"],"a":1,"w":"The Klan began as a social club in Tennessee in 1866 and became a terror group aiming to end Reconstruction. Similar groups included the White Line and Knights of the White Camellia.","p":"p. 467"},{"lo":"15.3","q":"Which of the following was an effect of the Enforcement Acts and the Ku Klux Klan Act?","o":["Grant sent troops to South Carolina and the Klan was largely destroyed by 1872","Violence ended across the South and black voters were protected in every state after 1872","The Supreme Court upheld every conviction brought under the acts in 1876","State governments took over the prosecution of Klan crimes from the federal government"],"a":0,"w":"The acts made voting interference a federal crime. Grant used them in October 1871 for mass arrests, but violence by other groups continued through the 1870s.","p":"pp. 468–469"},{"lo":"15.3","q":"What did the Colfax Massacre of 1873 illustrate?","o":["Federal troops in Louisiana had defeated the Democratic sheriff and his supporters","Black militias had taken over the town and removed the elected Republican sheriff","The Klan had successfully been prevented from operating in Louisiana by Grant","Armed whites could kill dozens of black men when help did not arrive in time"],"a":3,"w":"Black families, including Sheriff William Ward, barricaded themselves and asked for the army, which came too late. At least 60 were killed by whites led by Christopher Columbus Nash.","p":"p. 467"},{"lo":"15.3","q":"What did the Supreme Court decide in United States v. Cruikshank (1876)?","o":["The Fourteenth Amendment gave Congress broad power to punish private citizens","Louisiana’s monopoly on slaughtering violated the Fourteenth Amendment","Protecting the rights of individuals was a state duty and not a federal one","The Civil Rights Act of 1875 was unconstitutional and could not be enforced"],"a":2,"w":"The case came from the Colfax attack. Chief Justice Waite ruled the charges unconstitutional, taking away a major federal enforcement power. The 1875 Act was struck down later, in 1883.","p":"p. 470"},{"lo":"15.3","q":"All of the following helped create Northern weariness with Reconstruction EXCEPT","o":["Charges of corruption in Southern Reconstruction governments and in the Grant administration","Backlash after U.S. soldiers removed Democrats from the Louisiana legislative hall in 1874","A growing Northern belief that Southern blacks should be armed to defend themselves","Supreme Court decisions that narrowed the reach of the Fourteenth Amendment"],"a":2,"w":"Corruption, the Whiskey Ring, and the backlash over army intervention eroded Northern support. Samuel Miller said he was “losing interest in these matters.” There was no wave of support for black self-defense.","p":"pp. 469–470"},{"lo":"15.3","q":"Which statement about the disputed election of 1876 is correct?","o":["Hayes won the popular vote by a wide margin and won every Southern state easily","The election was settled in the Supreme Court without any congressional involvement","Tilden won the electoral vote and became president, but Hayes protested to Congress","Tilden won the popular vote, but a commission decided the disputed votes"],"a":3,"w":"Tilden’s popular vote lead was clear, but the votes of Florida, Louisiana, and South Carolina were disputed. A commission voted 8 to 7 for Hayes, and a compromise followed.","p":"pp. 471"},{"lo":"15.3","q":"What did Hayes agree to in the Compromise of 1877?","o":["Withdrawing federal troops so the South could manage its own affairs","Appointing Tilden to the Supreme Court after the dispute was settled","Sending more troops to protect black voters in the South after his inauguration","Ending the Whiskey Ring investigation in return for Southern electoral votes"],"a":0,"w":"Hayes promised “kind consideration” for the South. After March 1877 the remaining troops no longer intervened, and federal support for Reconstruction ended.","p":"p. 471"},{"lo":"15.3","q":"Which of the following best describes Redemption?","o":["Southern blacks were redeemed from debt through the Freedmen’s Bureau program","White Democrats retook Southern governments and ended black political rights","Congress brought Confederate states back after they ratified the Fourteenth Amendment","Johnson’s early plan to pardon rebels who swore loyalty to the Union"],"a":1,"w":"The term was used by opponents of Reconstruction for the era after federal involvement ended. It was uneven, and in some places blacks held office into the 1890s.","p":"pp. 449, 466"}];
+  var WARM_RAW = [{"lo":"15.1","q":"Who became president after Lincoln’s assassination?","o":["Ulysses S. Grant","Andrew Johnson","Rutherford B. Hayes","Hannibal Hamlin"],"a":1,"w":"He had been vice president for only 6 weeks.","p":"p. 450"},{"lo":"15.1","q":"What agency did Congress create in March 1865 to help former slaves?","o":["Union Leagues","Department of Justice","Joint Committee","Freedmen’s Bureau"],"a":3,"w":"It provided food, schools, and protection.","p":"p. 448"},{"lo":"15.1","q":"Which group wanted full rights for former slaves, including the vote and land?","o":["Radical Republicans","The Know-Nothing Party","Southern Democrats","Copperheads"],"a":0,"w":"They were led by Sumner and Stevens.","p":"p. 447"},{"lo":"15.1","q":"What were the Black Codes?","o":["Laws protecting black voters","Rules for military districts","Laws limiting freedom","Amendments to the Constitution"],"a":2,"w":"They controlled black labor and movement.","p":"p. 451"},{"lo":"15.1","q":"Which state passed the first Black Code in November 1865?","o":["South Carolina","Louisiana","Mississippi","Virginia"],"a":2,"w":"Other Southern states soon followed.","p":"p. 451"},{"lo":"15.1","q":"Which senator proposed the Civil Rights Bill of 1866?","o":["Lyman Trumbull","Charles Sumner","Ben Wade","William Fessenden"],"a":0,"w":"He was a moderate Illinois Republican.","p":"p. 452"},{"lo":"15.1","q":"What happened to Johnson’s vetoes of the Civil Rights Act and the Freedmen’s Bureau bill?","o":["The Senate upheld them","The courts struck them down","He later withdrew them","Congress overrode them"],"a":3,"w":"It took a two-thirds vote.","p":"p. 453"},{"lo":"15.1","q":"Which amendment defined citizenship and guaranteed equal protection?","o":["Thirteenth","Fourteenth","Fifteenth","Seventeenth"],"a":1,"w":"Ratified in July 1868.","p":"p. 453"},{"lo":"15.1","q":"Into how many military districts did the 1867 Reconstruction Act divide the South?","o":["Five","Three","Seven","Ten"],"a":0,"w":"It was meant to oversee new constitutions.","p":"p. 454"},{"lo":"15.1","q":"Whom did Johnson fire in February 1868, leading to his impeachment?","o":["Ulysses S. Grant","Gideon Welles","Edwin Stanton","William Fessenden"],"a":2,"w":"He had violated the Tenure of Office Act.","p":"p. 455"},{"lo":"15.1","q":"By how many Senate votes was Johnson acquitted?","o":["Five","One","Ten","Seventeen"],"a":1,"w":"He survived by a single vote.","p":"p. 456"},{"lo":"15.1","q":"What was Grant’s campaign slogan in 1868?","o":["“Free Soil, Free Labor”","“Tilden or War”","“Remember the Maine”","“Let Us Have Peace”"],"a":3,"w":"He was the Republican war hero.","p":"p. 456"},{"lo":"15.1","q":"What did the Fifteenth Amendment protect?","o":["The right to own land","The right of women to vote","The right to attend school","Voting regardless of race"],"a":3,"w":"Ratified in February 1870.","p":"p. 456"},{"lo":"15.2","q":"Who was the first African-American elected to the U.S. Senate?","o":["Blanche K. Bruce","Hiram Revels","Joseph Rainey","Frederick Douglass"],"a":1,"w":"He filled Jefferson Davis’s old seat.","p":"p. 458"},{"lo":"15.2","q":"Which black educator said Reconstruction was “a whole race trying to go to school”?","o":["William Lloyd Garrison","Frederick Douglass","Booker T. Washington","Henry McNeal Turner"],"a":2,"w":"He remembered the hunger for education.","p":"pp. 459–460"},{"lo":"15.2","q":"Which general issued Special Field Order No. 15 giving 40-acre parcels?","o":["William Sherman","Ulysses S. Grant","O. O. Howard","Philip Sheridan"],"a":0,"w":"He issued it after reaching Savannah.","p":"p. 462"},{"lo":"15.2","q":"Which president ended the “40 acres and a mule” policy?","o":["Ulysses S. Grant","Abraham Lincoln","Andrew Johnson","Rutherford B. Hayes"],"a":2,"w":"He pardoned owners and returned their land.","p":"p. 462"},{"lo":"15.2","q":"What was sharecropping?","o":["Working for weekly cash wages","Owning land after a year of work","Renting a house in a city","Farming for a crop share"],"a":3,"w":"It tied families to credit and debt.","p":"p. 464"},{"lo":"15.2","q":"Which Southern state set up a land commission that gave land to about 14,000 black families?","o":["Mississippi and Alabama","South Carolina","Georgia","Texas"],"a":1,"w":"The town of Promised Land was one result.","p":"p. 463"},{"lo":"15.3","q":"What did Southerners call Northerners who moved South during Reconstruction?","o":["Carpetbaggers","Scalawags","Redeemers","Southern Unionists"],"a":0,"w":"They were said to carry their possessions in a bag.","p":"p. 466"},{"lo":"15.3","q":"What was the Ku Klux Klan’s goal?","o":["Ending Reconstruction","Expanding black voting rights","Supporting Republican governors","Keeping the Union together"],"a":0,"w":"It was founded in Tennessee in 1866.","p":"p. 467"},{"lo":"15.3","q":"Which president ordered troops into South Carolina in 1871 to arrest Klan leaders?","o":["Andrew Johnson","Ulysses S. Grant","Rutherford B. Hayes","Abraham Lincoln"],"a":1,"w":"The Klan was largely destroyed by 1872.","p":"p. 469"},{"lo":"15.3","q":"Which Supreme Court case sharply limited the Fourteenth Amendment in 1873?","o":["Plessy v. Ferguson","Dred Scott v. Sandford","Marbury v. Madison","Slaughterhouse Cases"],"a":3,"w":"It involved New Orleans butchers.","p":"p. 470"},{"lo":"15.3","q":"Who was inaugurated as president in March 1877, ending Reconstruction?","o":["Samuel J. Tilden","Horace Greeley","Rutherford Hayes","Chester A. Arthur"],"a":2,"w":"He had agreed to withdraw federal support.","p":"p. 471"}];
+  var ESSAYS = [{"n":42,"lo":"15.1","topic":"Federal Reconstruction Policy","prompt":"Compare Presidential Reconstruction and Congressional Reconstruction, and explain why Congress took control.","pts":["Describe Johnson’s May 1865 plan: amnesty, pardons, and ratification of the Thirteenth Amendment (pp. 450–451).","Explain the Black Codes and the election of former Confederate leaders as signs of failure (pp. 451–452).","Discuss Trumbull’s bills, Johnson’s vetoes, and the overrides (pp. 452–453).","Explain the Fourteenth Amendment and the Reconstruction Act of 1867 (pp. 453–454).","Explain the impeachment and the Fifteenth Amendment (pp. 454–458).","Write a concise and effective conclusion."]},{"n":43,"lo":"15.3","topic":"Terror, Apathy, and the Creation of the Segregated South","prompt":"Explain the reasons Reconstruction ended and the impact of Redemption on African-Americans.","pts":["Describe the Klan and other violence, including Colfax and Mississippi (pp. 466–468).","Explain federal efforts to defend Reconstruction: the Enforcement Acts and Grant’s actions (pp. 468–469).","Discuss Northern weariness, corruption scandals, and the Supreme Court decisions (pp. 469–470).","Explain the 1876 election and the Compromise of 1877 (pp. 470–471).","Describe Jim Crow, disenfranchisement, and Plessy (pp. 471–472).","Write a concise and effective conclusion."]}];
+
+  function chapterOf(lo) { return lo.split(".")[0]; }
+
+  function tag(set) {
+    return set.map(function (Q, i) {
+      var n = i + 1, nn = n < 10 ? "0" + n : "" + n;
+      Q.s = (set === WARM_RAW) ? "Remember the Facts" : "Understand the Connections";
+      Q.diff = (set === WARM_RAW) ? "1 \u2013 Easy" : "3 \u2013 Difficult";
+      Q.topic = TOPIC_TITLE[Q.lo];
+      Q.title = "TB_C15_" + nn + "_Ch" + chapterOf(Q.lo) + "_" + Q.topic + "_" + Q.s + "_LO " + Q.lo;
+      return Q;
+    });
+  }
+  var WARM = tag(WARM_RAW);
+  var HARD = tag(HARD_RAW);
+
+  /* ---------- Helpers ---------- */
+  function el(tag, cls, html) { var e = document.createElement(tag); if (cls) e.className = cls; if (html !== undefined) e.innerHTML = html; return e; }
+  function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
+
+  /* ---------- Tabs ---------- */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function showTab(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      var panel = document.getElementById(t.getAttribute("aria-controls"));
+      if (panel) panel.hidden = !on;
+    });
+    window.scrollTo(0, 0);
+  }
+  tabs.forEach(function (t) { t.addEventListener("click", function () { showTab(t); }); });
+
+  /* ---------- Timeline ---------- */
+  var tl = document.getElementById("tl");
+  TIMELINE.forEach(function (r) {
+    tl.appendChild(el("li", "", '<div class="yr">' + esc(r[0]) + '</div><div>' + esc(r[1]) + ' <span class="chip ch">Ch. ' + r[3] + '</span> <span class="chip">' + esc(r[2]) + '</span></div>'));
+  });
+
+  /* ---------- Sections ---------- */
+  var secHost = document.getElementById("sections");
+  SECTIONS.forEach(function (s) {
+    var d = el("details");
+    d.appendChild(el("summary", "", '<span class="sum-left">' + esc(s.t) + '</span><span class="chip ch">Ch. ' + s.ch + '</span> <span class="chip">' + esc(s.p) + '</span>'));
+    var body = el("div", "body");
+    body.innerHTML = "<ul>" + s.b.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    d.appendChild(body);
+    secHost.appendChild(d);
+  });
+
+  /* ---------- Terms ---------- */
+  var termHost = document.getElementById("terms");
+  TERMS.forEach(function (t) {
+    var d = el("details");
+    d.appendChild(el("summary", "", '<span class="sum-left">' + esc(t[0]) + '</span><span class="chip ch">Ch. ' + t[2] + '</span>'));
+    d.appendChild(el("div", "body", "<p>" + esc(t[1]) + "</p>"));
+    termHost.appendChild(d);
+  });
+
+  /* ---------- Practice ---------- */
+  var qHost = document.getElementById("qs");
+  var scoreNum = document.getElementById("scoreNum");
+  var scoreLbl = document.getElementById("scoreLbl");
+  var setNote = document.getElementById("setNote");
+  var submitRow = document.getElementById("submitRow");
+  var LETTERS = ["A", "B", "C", "D"];
+  var curSet = "hard";
+  var mode = "exam";
+  var items = [];
+  var submitted = false;
+
+  function setPressed(id, on) { document.getElementById(id).setAttribute("aria-pressed", on ? "true" : "false"); }
+
+  function updateScore() {
+    var answered = items.filter(function (it) { return it.chosen !== null; }).length;
+    if (mode === "exam" && !submitted) {
+      scoreNum.textContent = answered + " / " + items.length;
+      scoreLbl.textContent = "answered";
+    } else if (mode === "exam" && submitted) {
+      var c1 = items.filter(function (it) { return it.chosen === it.Q.a; }).length;
+      scoreNum.textContent = c1 + " / " + items.length;
+      scoreLbl.textContent = "correct";
+    } else {
+      var c2 = items.filter(function (it) { return it.done && it.chosen === it.Q.a; }).length;
+      var d2 = items.filter(function (it) { return it.done; }).length;
+      scoreNum.textContent = c2 + " / " + d2;
+      scoreLbl.textContent = "correct";
+    }
+  }
+
+  function reveal(it) {
+    it.done = true;
+    it.btns.forEach(function (b) { b.disabled = true; b.classList.remove("sel"); });
+    var ok = (it.chosen === it.Q.a);
+    if (it.chosen === null) {
+      it.btns[it.Q.a].classList.add("correct");
+    } else if (ok) {
+      it.btns[it.chosen].classList.add("correct");
+    } else {
+      it.btns[it.chosen].classList.add("wrong");
+      it.btns[it.Q.a].classList.add("correct");
+    }
+    var verdict = it.chosen === null ? "Not answered. Answer: " + LETTERS[it.Q.a] + "." : (ok ? "Correct." : "Answer: " + LETTERS[it.Q.a] + ".");
+    var html = '<strong class="' + (ok ? "ok" : "no") + '">' + esc(verdict) + "</strong> " + esc(it.Q.w) + ' <span class="chip ch">Ch. ' + chapterOf(it.Q.lo) + '</span> <span class="chip">' + esc(it.Q.p) + "</span>";
+    if (it.Q.title) {
+      html += '<div class="tb"><b>Answer:</b> ' + LETTERS[it.Q.a] +
+        "<br><b>Question Title:</b> " + esc(it.Q.title) +
+        "<br><b>Learning Objective:</b> " + esc(it.Q.lo) +
+        "<br><b>Topic:</b> " + esc(it.Q.topic) +
+        "<br><b>Skill Level:</b> " + esc(it.Q.s) +
+        "<br><b>Difficulty Level:</b> " + esc(it.Q.diff) + "</div>";
+    }
+    it.why.innerHTML = html;
+    it.why.classList.add("show");
+  }
+
+  function buildQuestions() {
+    var set = curSet === "hard" ? HARD : WARM;
+    qHost.innerHTML = "";
+    items = [];
+    submitted = false;
+    submitRow.style.display = mode === "exam" ? "" : "none";
+    setNote.textContent = curSet === "hard"
+      ? "24 hard questions covering Chapter 15, focused on causes, comparisons, and true/false judgment calls rather than trivia. Options are kept short and similar in length on purpose."
+      : "24 easier warm-up questions covering Chapter 15 on the main events, people, and terms."
+    ;
+    set.forEach(function (Q, i) {
+      var card = el("div", "card q");
+      card.appendChild(el("div", "meta", '<span class="tag">' + esc(Q.s) + '</span><span class="chip ch">Ch. ' + chapterOf(Q.lo) + '</span><span class="chip">LO ' + esc(Q.lo) + '</span>'));
+      card.appendChild(el("div", "stem", (i + 1) + ") " + esc(Q.q)));
+      var it = { Q: Q, btns: [], why: el("div", "why"), chosen: null, done: false };
+      Q.o.forEach(function (text, k) {
+        var b = el("button", "opt", "<b>" + LETTERS[k] + ")</b>" + esc(text));
+        b.type = "button";
+        b.addEventListener("click", function () {
+          if (it.done || submitted) return;
+          it.chosen = k;
+          if (mode === "practice") { reveal(it); }
+          else { it.btns.forEach(function (x, j) { x.classList.toggle("sel", j === k); }); }
+          updateScore();
+        });
+        it.btns.push(b);
+        card.appendChild(b);
+      });
+      card.appendChild(it.why);
+      qHost.appendChild(card);
+      items.push(it);
+    });
+    updateScore();
+  }
+
+  function buildEssays() {
+    var host = document.getElementById("essays");
+    host.innerHTML = "";
+    ESSAYS.forEach(function (E) {
+      var card = el("div", "card essay");
+      card.appendChild(el("p", "", "<strong>" + E.n + ") " + esc(E.prompt) + "</strong> <span class=\"chip ch\">Ch. " + chapterOf(E.lo) + "</span>"));
+      var d = el("details");
+      d.appendChild(el("summary", "", '<span class="sum-left">Show the ideal answer outline</span>'));
+      var body = el("div", "body");
+      body.innerHTML = "<p>An ideal answer will:</p><ol>" + E.pts.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol>" +
+        '<div class="tb"><b>Question Title:</b> TB_C15_' + E.n + "_Ch" + chapterOf(E.lo) + "_" + esc(E.topic) + "_Analyze It_LO " + E.lo +
+        "<br><b>Learning Objective:</b> " + E.lo + "<br><b>Topic:</b> " + esc(E.topic) +
+        "<br><b>Skill Level:</b> Analyze It<br><b>Difficulty Level:</b> 3 \u2013 Difficult</div>";
+      d.appendChild(body);
+      card.appendChild(d);
+      host.appendChild(card);
+    });
+  }
+
+  document.getElementById("submitBtn").addEventListener("click", function () {
+    submitted = true;
+    items.forEach(reveal);
+    updateScore();
+    document.getElementById("qs").scrollIntoView();
+  });
+  document.getElementById("resetBtn").addEventListener("click", function () {
+    buildQuestions();
+    document.getElementById("p-practice").scrollIntoView();
+  });
+  document.getElementById("setHard").addEventListener("click", function () { curSet = "hard"; setPressed("setHard", true); setPressed("setWarm", false); buildQuestions(); });
+  document.getElementById("setWarm").addEventListener("click", function () { curSet = "warm"; setPressed("setHard", false); setPressed("setWarm", true); buildQuestions(); });
+  document.getElementById("modeExam").addEventListener("click", function () { mode = "exam"; setPressed("modeExam", true); setPressed("modePractice", false); buildQuestions(); });
+  document.getElementById("modePractice").addEventListener("click", function () { mode = "practice"; setPressed("modeExam", false); setPressed("modePractice", true); buildQuestions(); });
+
+  buildQuestions();
+  buildEssays();
+})();
+</script>
+</body>
+</html>
